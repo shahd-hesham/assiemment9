@@ -210,19 +210,19 @@ body {
   color: #7a7a7a;
 }
 @media (max-width: 576px) {
- 
+  /* اخفاء الايقونات */
   .nav-actions .notif,
   .nav-actions .fa-gear {
     display: none;
   }
 
-
+  /* اخفاء النص الأصلي داخل الزر */
   .nav-actions .add-btn {
     font-size: 14px;
     padding: 8px 12px;
   }
 
-  
+  /* لو محتاج اخفاء النص الداخلي للأصلية */
   .nav-actions .add-btn span {
     display: none;
   }
